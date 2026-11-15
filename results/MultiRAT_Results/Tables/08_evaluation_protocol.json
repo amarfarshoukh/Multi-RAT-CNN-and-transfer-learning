@@ -1,0 +1,14 @@
+{
+  "selected_model": "Custom CNN + LeakyReLU",
+  "selection_metric": "validation_macro_f1",
+  "test_samples": 2027,
+  "test_used_for_model_selection": false,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "note": "Test evaluated after validation-based model selection. Source-order groups are provisional, not verified recording-session identifiers."
+}

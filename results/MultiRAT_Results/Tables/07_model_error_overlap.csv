@@ -1,0 +1,5 @@
+Condition,Samples
+Both correct,1694
+Both incorrect,113
+Only CNN incorrect,50
+Only MobileNetV2 incorrect,201

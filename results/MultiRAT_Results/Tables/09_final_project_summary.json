@@ -1,0 +1,19 @@
+{
+  "Dataset": "Multi-RAT",
+  "Full dataset observations": 92500,
+  "Research subset observations": 10000,
+  "Number of classes": 5,
+  "Selected model": "Custom CNN + LeakyReLU",
+  "Validation macro-F1": 0.9201523333229169,
+  "Test macro-F1": 0.8869370802321832,
+  "Test accuracy": 0.88751850024667,
+  "Best transfer learning model": "MobileNetV2 \u2014 120-layer fine-tuning",
+  "Test set used for model selection": false,
+  "Limitations": [
+    "Experiments use a 10000-sample research subset.",
+    "Numeric technology-label mapping requires source confirmation.",
+    "Source-order blocks are not verified recording-session groups.",
+    "Frequency-domain feature representation is provisional.",
+    "Real-world deployment performance has not been established."
+  ]
+}

@@ -1,0 +1,6 @@
+Model,Exists,Size (MB)
+Selected custom CNN,True,1.11
+Frozen MobileNetV2,True,9.25
+Fine-tuned MobileNetV2 (30),True,20.78
+Fine-tuned MobileNetV2 (80),True,24.83
+Fine-tuned MobileNetV2 (120),True,25.83
