@@ -1,0 +1,5 @@
+Model,Macro-F1
+Frozen EfficientNetB0,0.6993641599
+Fine-tuned EfficientNetB0,0.7901867773900663
+Fine-tuned MobileNetV2 (120),0.8461555987
+Custom CNN + LeakyReLU,0.9201523333

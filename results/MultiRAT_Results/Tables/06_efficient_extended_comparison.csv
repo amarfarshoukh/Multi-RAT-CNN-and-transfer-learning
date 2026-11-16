@@ -1,0 +1,5 @@
+Model,Macro-F1
+EfficientNetB0 — 160 layers,0.8129144675
+EfficientNetB0 — Extended,0.8212901505416207
+MobileNetV2 — 120 layers,0.8461555987
+Custom CNN + LeakyReLU,0.9201523333

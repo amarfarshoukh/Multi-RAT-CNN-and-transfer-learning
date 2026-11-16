@@ -1,0 +1,12 @@
+Architecture,Configuration,Validation Macro-F1
+MobileNetV2,Frozen,0.7427
+MobileNetV2,30 layers,0.7889
+MobileNetV2,80 layers,0.8283
+MobileNetV2,Continue 80 layers,0.8352
+MobileNetV2,120 layers,0.8462
+EfficientNetB0,Frozen,0.6994
+EfficientNetB0,80 layers,0.7902
+EfficientNetB0,Continue 80 layers,0.7987
+EfficientNetB0,160 layers,0.8129
+EfficientNetB0,Extended 160 layers,0.8213
+Custom CNN,LeakyReLU,0.9202

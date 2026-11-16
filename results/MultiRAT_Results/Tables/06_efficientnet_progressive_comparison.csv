@@ -1,0 +1,4 @@
+Experiment,Unfrozen region,Trainable layers,Learning rate,Additional epochs,val_macro_f1,val_balanced_accuracy,val_cross_entropy
+unfreeze_160_layers,160,127,3e-06,10,0.8129144674794988,0.8148768679247409,0.4436773215111391
+continue_80_layers,80,63,3e-06,10,0.7986973723227353,0.8001536924466457,0.47931689004748684
+Original EfficientNetB0 (80),80,63,1e-05,0,0.7901867773900663,0.79181128824249,0.5002012855342625
