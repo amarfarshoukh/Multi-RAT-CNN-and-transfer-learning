@@ -177,6 +177,13 @@ Future experiments could train on the complete dataset, use verified recording-s
 
 ---
 
-Academic project — M2 Artificial Intelligence & Data Engineering, Lebanese University.
+## Project Team
 
-[Amar Masalkhi Farshoukh — GitHub](https://github.com/amarfarshoukh)
+- Amar Masalkhi Farshoukh
+- Aya Mrad
+- Zahraa Tarhini
+
+**Academic Program:** M2 – Artificial Intelligence & Data Engineering  
+**Institution:** Lebanese University – Faculty of Science  
+**Course:** MIAI 504 – Neural Networks and Deep Learning  
+**Academic Year:** 2026–2027
